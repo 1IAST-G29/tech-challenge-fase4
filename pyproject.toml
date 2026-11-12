@@ -1,0 +1,32 @@
+[project]
+name = "tech-challenge-fase4"
+version = "0.1.0"
+description = "Voice of Customer Intelligence com RAG para avaliações da Olist"
+readme = "README.md"
+authors = [
+    { name = "Pedro Lavôr", email = "thiagolavor33@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "kagglehub>=1.0.3",
+    "pandas>=2.2.3",
+    "scikit-learn>=1.5.2",
+    "streamlit>=1.40.0",
+    "joblib>=1.4.2",
+    "requests>=2.32.3",
+    "openai>=2.0.0",
+    "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=8.3.3",
+]

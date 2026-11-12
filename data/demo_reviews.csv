@@ -1,0 +1,16 @@
+review_id,review_score,review_comment_title,review_comment_message,review_creation_date,product_category_name,delivery_delay_days
+r001,1,Entrega atrasada,"Meu pedido chegou 12 dias depois do prazo e ninguém respondeu no atendimento.",2017-03-12,moveis_decoracao,12
+r002,1,Produto com defeito,"O liquidificador parou de funcionar no segundo uso. Quero troca.",2017-05-09,eletroportateis,0
+r003,5,Excelente,"Entrega antes do prazo e produto muito bem embalado.",2017-06-20,beleza_saude,-2
+r004,2,Demora,"A transportadora demorou muito e a caixa chegou amassada.",2017-09-05,eletronicos,8
+r005,5,Recomendo,"Produto de ótima qualidade e vendedor atencioso.",2017-11-28,cama_mesa_banho,0
+r006,1,Não recebi,"O prazo acabou e até agora não recebi minha compra.",2018-01-17,informatica_acessorios,15
+r007,4,Bom produto,"Gostei da qualidade. A entrega foi rápida.",2018-02-03,esporte_lazer,-1
+r008,2,Atendimento ruim,"O produto veio diferente do anunciado e o suporte não resolveu.",2018-03-19,brinquedos,0
+r009,5,Perfeito,"Chegou certinho, antes da data prevista. Muito satisfeito.",2018-04-08,utilidades_domesticas,-3
+r010,1,Qualidade baixa,"A peça quebrou na primeira semana de uso.",2018-05-27,ferramentas_jardim,0
+r011,3,Atraso,"Entrega atrasou mas o produto estava correto quando chegou.",2018-06-11,telefonia,4
+r012,5,Ótima compra,"Site fácil de usar, atendimento educado e produto excelente.",2018-07-22,livros_tecnicos,0
+r013,1,Sem retorno,"Pedido atrasado e não consigo falar com a loja.",2018-08-01,automotivo,10
+r014,4,Satisfeito,"A embalagem protegeu bem o produto e a entrega foi no prazo.",2018-08-18,papelaria,0
+r015,2,Arrependido,"O tamanho não corresponde ao anúncio e a devolução é confusa.",2018-09-09,moda,0
